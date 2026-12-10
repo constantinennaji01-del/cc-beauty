@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C&C Beauty — 60-Second Skin & Wellness Audit</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@400;500&family=Space+Mono&display=swap">
+<style>
+:root{--bg:#F5EFE8;--card:#FFFFFF;--ink:#231715;--mut:#6B5B54;--acc:#B8926A;--vel:#231715;--line:#E2D7CC;--btnt:#F5EFE8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.55 Inter,system-ui,sans-serif}
+.app{max-width:480px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px;padding:16px 20px 12px}
+.mono{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.16em;font-size:10.5px;color:var(--mut)}
+.word{font-family:'Space Mono',monospace;letter-spacing:.3em;font-size:12px}
+.bar{height:2px;background:var(--line)}.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s}
+main{flex:1;padding:28px 20px 24px}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:300;line-height:1.08;margin:12px 0 14px}
+h1{font-size:40px;font-style:italic}h2{font-size:32px}
+p{color:var(--mut);margin:0 0 24px}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);color:var(--ink);font:500 15px/1.4 Inter,sans-serif;padding:18px 16px;margin-bottom:10px;min-height:60px;cursor:pointer;transition:all .15s}
+.opt.on{background:var(--vel);color:var(--btnt);border-color:var(--vel);transform:scale(.99)}
+.btn{display:block;width:100%;background:var(--vel);color:var(--btnt);border:1px solid var(--vel);font:400 12px 'Space Mono',monospace;letter-spacing:.16em;text-transform:uppercase;padding:19px 12px;text-align:center;text-decoration:none;cursor:pointer}
+.btn[disabled]{opacity:.35;pointer-events:none}
+.ghost{background:none;color:var(--mut);border:none;font:12px 'Space Mono',monospace;letter-spacing:.12em;text-transform:uppercase;padding:14px 0;cursor:pointer;display:block;margin:6px auto 0;text-decoration:underline;text-underline-offset:4px}
+.q{margin:22px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);padding:22px 18px}
+table{width:100%;border-collapse:collapse;margin:18px 0}
+th{text-align:left;font:400 10px 'Space Mono',monospace;letter-spacing:.16em;color:var(--mut);padding:8px 6px 8px 0;border-bottom:1px solid var(--line)}
+td{padding:12px 6px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:13.5px}
+td:first-child{font-family:'Space Mono',monospace;color:var(--acc);width:34px}
+td:last-child{color:var(--mut);width:34%}
+.strip{border-left:2px solid var(--acc);padding:4px 0 4px 12px;margin:0 0 20px;font-size:13px;color:var(--mut)}
+.load{text-align:center;padding:90px 0}.load b{display:block;width:34px;height:1px;background:var(--acc);margin:20px auto 0;animation:p 1.2s ease-in-out}
+@keyframes p{0%{width:0}100%{width:140px}}
+footer{padding:18px 20px 26px;text-align:center;border-top:1px solid var(--line)}
+</style></head><body>
+<div class="app">
+<header>
+<svg width="38" height="22" viewBox="0 0 38 22" fill="none" stroke="currentColor" stroke-width="1.3" aria-label="C Ɔ monogram"><path d="M15 4.5A7.5 7.5 0 1 0 15 17.5"/><path d="M23 4.5A7.5 7.5 0 1 1 23 17.5"/></svg>
+<span class="word">C&amp;C BEAUTY</span></header>
+<div class="bar"><i id="pb"></i></div>
+<main id="m"></main>
+<footer class="mono">Corrected within. Refined without. · Batch-verified Owerri dispatch</footer>
+</div>
+<script>
+var WA_NUMBER="2348067891254";
+var P={
+A:{c:"01",t:"Melanin Clarity & Dark-Spot System",m:"Alpha arbutin and kojic acid slow melanin production at the skin surface, while daily SPF prevents new pigment from forming. Internal glutathione, vitamin C and alpha-lipoic acid reduce the oxidative load that keeps marks stubborn, so tone corrects from both directions.",r:[["Alpha Arbutin + Kojic Serum","Topical"],["Broad-Spectrum SPF 50 PA++++","Protection"],["L-Glutathione + Vit C + ALA","Internal Antioxidant"]]},
+B:{c:"02",t:"Hormonal & Oily Acne Clear System",m:"Salicylic acid clears congested pores while niacinamide and zinc regulate oil and support the barrier on the surface. Evening primrose oil supports hormonal balance through the cycle, addressing the internal driver behind jawline breakouts.",r:[["2% Salicylic Balancing Cleanser","Topical"],["Niacinamide 10% + Zinc Serum","Barrier"],["Evening Primrose Oil 1000mg","Internal Hormonal"]]},
+C:{c:"03",t:"Glass-Body & Even-Tone Glow Stack",m:"A brightening repair lotion and sealing body oil smooth rough texture and hold moisture where body skin loses it fastest. Internal glutathione and marine collagen support tone and skin structure from within, so the glow lasts beyond the surface.",r:[["Brightening Repair Body Lotion","Topical"],["Non-Comedogenic Glow Body Oil","Seal"],["L-Glutathione + Marine Collagen","Internal Glow"]]},
+D:{c:"04",t:"Feminine Balance & Confidence Protocol",m:"A pH-balanced wash cleanses without disturbing the natural external environment. A probiotic with cranberry supports healthy flora internally, and evening primrose oil supports cycle comfort, so balance is restored at the source.",r:[["pH-Balanced Gentle Intimate Wash","External"],["Women’s Probiotic + Cranberry","Flora"],["Evening Primrose Oil 1000mg","Cycle Balance"]]}};
+var S=[
+{k:"goal",l:"Step 01 // Primary correction goal",q:"What would you most like to correct",o:[["A","Stubborn Dark Spots & Uneven Facial Tone"],["B","Hormonal Chin/Jawline Acne & Excess Oil"],["C","Dull Body Skin, Rough Texture & Uneven Tone"],["D","Recurring Intimate pH Imbalance & Cycle Discomfort"]]},
+{k:"skin",l:"Step 02 // Skin & barrier profile",q:"How would you describe your skin",o:["Oily & Congestion-Prone","Dry or Dehydrated","Combination (Oily T-Zone)","Sensitive & Easily Irritated"]},
+{k:"trig",l:"Step 03 // Internal trigger pattern",q:"Which pattern feels most familiar",o:["Breakouts or mood shifts before my cycle","Sun exposure & slow-fading post-acne marks","Frequent bloating, sugar cravings, or yeast/UTI flares","Stress, poor sleep, or dull fatigued complexion"]}];
+var st=0,a={},m=document.getElementById("m"),pb=document.getElementById("pb");
+function bar(){pb.style.width=Math.min(st/5,1)*100+"%"}
+function back(){return st>0?'<button class="ghost" onclick="go(-1)">Back</button>':''}
+function go(d){st+=d;draw()}
+function pick(k,v){a[k]=v;if(st<=3){setTimeout(function(){go(1)},160)}draw(true)}
+function pk(k,i){var s=S[st-1],v=s.o[i];a[k]=Array.isArray(v)?v[0]:v;if(k==="goal")a.goalName=v[1];draw(true);setTimeout(function(){go(1)},200)}
+function sel(k,v){a[k]=v;draw()}
+function draw(){bar();var h="";
+if(st===0){h='<div class="mono">Clinical protocol diagnostic // 60 sec</div><h1>Stop treating internal triggers with surface guesswork.</h1><p>Answer four brief clinical questions to receive your matched Inside-Out topical and supplement protocol.</p><button class="btn" onclick="go(1)">Begin diagnostic</button>'}
+else if(st<=3){var s=S[st-1];h='<div class="mono">'+s.l+'</div><h2>'+s.q+'</h2>';s.o.forEach(function(o,i){var v=Array.isArray(o)?o[0]:o,t=Array.isArray(o)?o[1]:o;h+='<button class="opt'+(a[s.k]===v?' on':'')+'" onclick="pk(\''+s.k+'\','+i+')">'+t+'</button>'});h+=back()}
+else if(st===4){h='<div class="mono">Step 04 // Safety & dispatch routing</div><h2>Final checks</h2><div class="q mono">4A — Are you currently pregnant, nursing, or taking prescription medication?</div>';
+["No","Yes — Flag for Consultant Review"].forEach(function(v){h+='<button class="opt'+(a.safe===v?' on':'')+'" onclick="sel(\'safe\',this.dataset.v)" data-v="'+v+'">'+v+'</button>'});
+h+='<div class="q mono">4B — Delivery zone</div>';
+["Owerri (Same-Day / 24h Dispatch)","Outside Owerri (24–72h Nationwide Waybill)"].forEach(function(v){h+='<button class="opt'+(a.zone===v?' on':'')+'" onclick="sel(\'zone\',this.dataset.v)" data-v="'+v+'">'+v+'</button>'});
+h+='<div style="height:10px"></div><button class="btn" '+(a.safe&&a.zone?'':'disabled')+' onclick="go(1);setTimeout(function(){go(1)},1200)">Formulate my protocol</button>'+back()}
+else if(st===5){h='<div class="load"><div class="mono">Formulating your Inside-Out Protocol...</div><b></b></div>'}
+else{var p=P[a.goal],msg=wa(p),yes=a.safe.indexOf("Yes")===0;
+h='<div class="mono">Protocol '+p.c+' // '+p.t+'</div><div class="card"><h2 style="font-size:28px;margin-top:4px">'+p.t+'</h2><p style="margin-bottom:0">'+p.m+'</p><table><tr><th>STEP</th><th>FORMULATION</th><th>ROLE</th></tr>';
+p.r.forEach(function(r,i){h+='<tr><td>0'+(i+1)+'.</td><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'});
+h+='</table><div class="strip">100% Original · Batch-Code Verified Prior to Dispatch'+(yes?'<br><br>Advisory: because you indicated pregnancy, nursing or prescription medication, a consultant will review this protocol and we advise confirming with your physician before use.':'')+'</div>';
+h+='<a class="btn" target="_blank" rel="noopener" href="https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(msg)+'">Request protocol quote on WhatsApp</a><button class="ghost" onclick="cp()" id="cb">Copy Diagnostic Summary</button></div><button class="ghost" onclick="a={};st=0;draw()">Start again</button>'}
+m.innerHTML=h;window.scrollTo(0,0)}
+function wa(p){return "Hello C&C Beauty, I just completed my Skin & Wellness Audit.\n\n• Prescribed System: Protocol "+p.c+" — "+p.t+"\n• Skin Profile: "+a.skin+"\n• Internal Trigger: "+a.trig+"\n• Safety Note: "+a.safe+"\n• Delivery Location: "+a.zone+"\n\nPlease share the current stack price and payment details for dispatch."}
+function cp(){var t=wa(P[a.goal]),b=document.getElementById("cb");function ok(){b.textContent="Summary copied"}
+function fb(){var x=document.createElement("textarea");x.value=t;x.style.position="fixed";x.style.opacity="0";document.body.appendChild(x);x.select();try{document.execCommand("copy");ok()}catch(e){b.textContent="Copy unavailable"}document.body.removeChild(x)}
+try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}}
+draw();
+</script></body></html>
